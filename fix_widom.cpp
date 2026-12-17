@@ -16,7 +16,7 @@
    Contributing author: Evangelos Voyiatzis (Royal DSM)
    The widom energy output file export for energy analyis (Radhakrishnan Anbarasan)
    to enable this output follow the example like
-   fix mywidom adsorbate widom 1 1 0 12345 298 mol h2o dump_widom output_file widom_xyz_e.dat
+   fix mywidom adsorbate widom 1 1 0 12345 298 mol h2o dump_widom
    # timestep x y z insertion_energy
    $$\text{insertion\_energy} = (\text{energy\_full}() - \text{energy\_intra}) - \text{energy\_stored}$$
 ------------------------------------------------------------------------- */
