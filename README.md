@@ -7,4 +7,4 @@ dump_widom - To enable the output option
 output_file file_name - Add the user output file name (default; widom_xyz_e.dat)
 
 Example:
-fix mywidom adsorbate widom 100 100 0 12345 300 mol h2o dump_widom output_file widom_position_energy.dat
+fix mywidom adsorbate widom 1 1 0 12345 300 mol h2o dump_widom output_file widom_position_energy.dat
